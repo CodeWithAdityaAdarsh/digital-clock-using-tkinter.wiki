@@ -1,5 +1,3 @@
 *Digital Clock Using Tkinter*
 
 if you are here to download see this source code click on main.py to see online or download the project and open main.py file in your editor to get source code of this project and run at compiler to see the output of this project.
-
-sample output is given below:
